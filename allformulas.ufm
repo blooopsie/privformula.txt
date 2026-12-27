@@ -213,6 +213,7 @@ $ENDIF
   param bailout
     caption = "Bailout"
     default = 1.0e20
+  endparam
 $IFDEF VER40
     exponential = true
 $ENDIF
@@ -536,6 +537,9 @@ $ENDIF
     caption = "Power"
     default = (2,0)
   endparam
+  param seed
+    caption = "Julia seed"
+    default = (2,0)
   param bailout
     caption = "Bailout value"
     default = 4.0
